@@ -1,43 +1,41 @@
 <div align="center">
 
-<!-- Animated banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00b4d8&height=200&section=header&text=Ahmed%20Amine%20Sebti&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Embedded%20Systems%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00b4d8&height=180&section=header&text=Ahmed%20Amine%20Sebti&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Embedded%20Systems%20Engineering%20Student%20%7C%20INSAT&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
-</div>
+<br/>
 
-<div align="center">
+**Firmware · STM32 · Bare-metal C · Signal Processing · Robotics**
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│  > Initializing engineer profile...                         │
-│  > Loading: STM32 · Bare-metal C · Signal Processing       │
-│  > Status: Ready to build.                                  │
-└─────────────────────────────────────────────────────────────┘
-```
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ah586702315)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00b4d8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://AhmedAmineSebti.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmedAmineSebti)
 
 </div>
 
 ---
 
-## 🔧 About Me
+## About Me
 
-I'm an **Embedded Systems Engineer** passionate about low-level programming, microcontroller firmware, and real-time signal processing. I work close to the metal — where software meets silicon.
+I'm an **Embedded Systems Engineering student at INSAT**, Tunis — passionate about low-level firmware, microcontroller architecture, and real-time signal processing. I enjoy working close to the metal, where every cycle and every byte matters.
 
-- 🛠️ Building custom firmware for **STM32** microcontrollers
-- 📡 Designing **digital filters** (IIR/FIR) for signal processing applications
-- ⚡ Interested in **bootloaders**, **RTOS**, and bare-metal C
-- 🌐 Maintaining a personal portfolio at [AhmedAmineSebti.github.io](https://AhmedAmineSebti.github.io)
+- 🔩 Developing custom firmware for **STM32** microcontrollers (H7, G4 series)
+- 📐 Implementing **digital filters** (IIR/FIR) for signal processing pipelines
+- 🚀 Exploring **custom bootloaders**, peripheral drivers, and bare-metal C
+- 🤖 Enthusiast in **robotics** and embedded intelligence
+- 🎓 Member of **Discovery Club Junior** & **INSAT** engineering community
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Language |
-|--------|-------------|----------|
-| [**IIR_LP_FILTER_H723**](https://github.com/AhmedAmineSebti/IIR_LP_FILTER_H723) | IIR low-pass filter implementation on STM32H723 | C |
-| [**Stm32-Custom-Bootloader**](https://github.com/AhmedAmineSebti/Stm32-Custom-Bootloader) | Custom bootloader for STM32 microcontrollers | C |
-| [**Capacitance-Measurement-STM32G474RE**](https://github.com/AhmedAmineSebti/Capacitance-Measurement-System-on-STM32G474RE) | Capacitance measurement system using STM32G474RE | C |
-| [**Portfolio Website**](https://github.com/AhmedAmineSebti/AhmedAmineSebti.github.io) | Personal portfolio built with HTML/CSS | HTML |
+| Project | Description | Stack |
+|--------|-------------|-------|
+| [**IIR_LP_FILTER_H723**](https://github.com/AhmedAmineSebti/IIR_LP_FILTER_H723) | IIR low-pass filter on STM32H723 — optimized for real-time audio/sensor data | C · STM32H7 |
+| [**Stm32-Custom-Bootloader**](https://github.com/AhmedAmineSebti/Stm32-Custom-Bootloader) | Custom UART bootloader enabling in-field firmware updates | C · STM32 |
+| [**Capacitance-Measurement-STM32G474RE**](https://github.com/AhmedAmineSebti/Capacitance-Measurement-System-on-STM32G474RE) | Capacitance sensing system using STM32G474RE analog peripherals | C · STM32G4 |
+| [**Portfolio**](https://github.com/AhmedAmineSebti/AhmedAmineSebti.github.io) | Personal engineering portfolio | HTML · CSS |
 
 ---
 
@@ -47,7 +45,7 @@ I'm an **Embedded Systems Engineer** passionate about low-level programming, mic
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![Embedded](https://img.shields.io/badge/Embedded_Systems-FF6B35?style=for-the-badge&logo=arm&logoColor=white)
+![ARM](https://img.shields.io/badge/ARM_Cortex-0091BD?style=for-the-badge&logo=arm&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -56,30 +54,15 @@ I'm an **Embedded Systems Engineer** passionate about low-level programming, mic
 
 ---
 
-## 📊 GitHub Stats
+## 📫 Let's Connect
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AhmedAmineSebti&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8&text_color=ffffff" height="165"/>
+Feel free to reach out — whether it's about embedded systems, a project idea, or just to connect.
+
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ah586702315)
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedAmineSebti&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&text_color=ffffff" height="165"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmedAmineSebti&theme=tokyonight&hide_border=true&background=0d1117&ring=00b4d8&fire=00b4d8&currStreakLabel=00b4d8" width="60%"/>
-
-</div>
-
----
-
-## 📫 Connect with Me
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00b4d8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://AhmedAmineSebti.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmedAmineSebti)
+[![Portfolio](https://img.shields.io/badge/Visit%20My%20Portfolio-00b4d8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://AhmedAmineSebti.github.io)
 
 </div>
 
