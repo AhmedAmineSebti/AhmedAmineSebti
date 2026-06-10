@@ -24,7 +24,7 @@ I'm an **Embedded Systems Engineering student at INSAT**, Tunis — passionate a
 - 📐 Implementing **digital filters** (IIR/FIR) for signal processing pipelines
 - 🚀 Exploring **custom bootloaders**, peripheral drivers, and bare-metal C
 - 🤖 Enthusiast in **robotics** and embedded intelligence
-- 🎓 Member of **Discovery Club Junior** & **INSAT** engineering community
+- 🎓 Technical VP of **Aerobotix INSAT CLUB** 
 
 ---
 
